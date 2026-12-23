@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Story — Supun B Fernando | Sinhala Songwriter</title>
+  <meta name="description" content="Discover the journey, songwriting philosophy, and creative process of Sinhala lyricist Supun B Fernando." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Sans+Sinhala:wght@300;400;500;600;700&family=Noto+Serif+Sinhala:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: "#0b0a09",
+            espresso: "#14110e",
+            surface: "#1b1713",
+            gold: { DEFAULT: "#c9a25b", light: "#e6c88a" },
+            ivory: "#f4ede1",
+            muted: "#a69a8a"
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', '"Noto Serif Sinhala"', "serif"],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Sinhala"', "sans-serif"],
+            sinhala: ['"Noto Serif Sinhala"', "serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-obsidian text-ivory">
+
+  <!-- NAVIGATION -->
+  <header id="site-nav" class="site-nav fixed top-0 inset-x-0 z-50 border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group shrink-0">
+        <span class="w-10 h-10 rounded-full border border-gold/50 bg-espresso/80 flex items-center justify-center font-display text-xl text-gold-light">S</span>
+        <div class="leading-tight">
+          <span class="block font-display text-lg sm:text-xl tracking-wide text-ivory group-hover:text-gold-light transition-colors">Supun B Fernando</span>
+          <span class="block text-[10px] tracking-[0.26em] uppercase text-muted" data-en="Sinhala Lyricist" data-si="සිංහල ගීත රචක">Sinhala Lyricist</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8 text-sm">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">Story</a>
+        <a href="works.html" class="nav-link" data-i18n="nav.works">Discography</a>
+        <a href="lyrics.html" class="nav-link" data-i18n="nav.lyrics">Lyric Journal</a>
+        <a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Gallery</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Collaborate</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <div class="lang-toggle">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="si">සිං</button>
+        </div>
+        <a href="contact.html" class="hidden sm:inline-flex items-center btn-gold text-xs px-5 py-2.5 rounded-full" data-i18n="nav.cta">Commission a Song</a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="lg:hidden w-10 h-10 rounded-full border border-ivory/15 flex items-center justify-center text-ivory">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="fixed inset-0 z-[70] bg-obsidian/98 backdrop-blur-xl translate-x-full pointer-events-none transition-transform duration-400 flex flex-col justify-between p-8">
+    <div class="flex items-center justify-between">
+      <span class="font-display text-2xl text-gold-light">Supun B Fernando</span>
+      <button id="mobile-menu-close" type="button" aria-label="Close menu" class="w-10 h-10 rounded-full border border-ivory/20 flex items-center justify-center text-ivory">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-5 text-2xl font-display">
+      <a href="index.html" class="mobile-nav-link" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="mobile-nav-link" data-i18n="nav.about">Story</a>
+      <a href="works.html" class="mobile-nav-link" data-i18n="nav.works">Discography</a>
+      <a href="lyrics.html" class="mobile-nav-link" data-i18n="nav.lyrics">Lyric Journal</a>
+      <a href="gallery.html" class="mobile-nav-link" data-i18n="nav.gallery">Gallery</a>
+      <a href="contact.html" class="mobile-nav-link" data-i18n="nav.contact">Collaborate</a>
+    </nav>
+    <div class="pt-6 border-t border-ivory/10 flex items-center justify-between">
+      <span class="text-xs text-muted">Colombo, Sri Lanka</span>
+      <a href="contact.html" class="btn-gold text-xs px-5 py-2.5 rounded-full" data-i18n="nav.cta">Commission a Song</a>
+    </div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="relative pt-36 pb-20 sm:pt-44 sm:pb-24 overflow-hidden">
+    <div class="absolute inset-0 opacity-25">
+      <img src="assets/images/writing-desk.jpg" alt="Writing desk atmosphere" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-b from-obsidian via-obsidian/70 to-obsidian"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 text-center">
+      <span class="text-[11px] uppercase tracking-[0.28em] text-gold-light" data-en="The Writer Behind the Words" data-si="වචන පිටුපස සිටින රචකයා">The Writer Behind the Words</span>
+      <h1 class="mt-4 font-display text-5xl sm:text-6xl lg:text-7xl text-ivory leading-tight" data-en="A Story Told in Quiet Ink" data-si="නිහඬ තීන්තෙන් ලියැවුණු කතාව">
+        A Story Told in Quiet Ink
+      </h1>
+      <p class="mt-5 font-sinhala text-lg text-gold-light/90 max-w-2xl mx-auto">
+        “හැඟීමක් අවංක නම්, ඒක සරලම වචන දෙකකින් වුණත් මුළු හදවතම ස්පර්ශ කරනවා.”
+      </p>
+    </div>
+  </section>
+
+  <!-- BIOGRAPHY SPLIT -->
+  <section class="py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div class="lg:col-span-5 reveal-left">
+          <div class="rounded-3xl overflow-hidden border border-gold/25 shadow-2xl">
+            <img src="assets/images/portrait-supun.jpg" alt="Supun B Fernando portrait" class="w-full aspect-[3/4] object-cover" />
+          </div>
+        </div>
+        <div class="lg:col-span-7 reveal-right">
+          <span class="text-[11px] uppercase tracking-[0.24em] text-gold-light" data-en="Biography" data-si="ජීවිත කතාව">Biography</span>
+          <h2 class="mt-3 font-display text-4xl sm:text-5xl text-ivory" data-en="Supun B Fernando" data-si="සුපුන් බී ප්‍රනාන්දු">Supun B Fernando</h2>
+          <p class="mt-6 text-sm sm:text-base text-ivory/80 leading-relaxed" data-en="Born and raised in Sri Lanka with a lifelong love for classical Sinhala poetry, acoustic storytelling, and late-night radio melodies, Supun B Fernando writes lyrics that feel like a quiet conversation with someone who truly understands you." data-si="ශ්‍රී ලාංකික සම්භාව්‍ය කාව්‍ය රසය, සරල සංගීතය සහ රාත්‍රී ගීතවල උණුසුම අතර හැදී වැඩුණු සුපුන් බී ප්‍රනාන්දු, හදවතට ළඟම හැඟීම් සරල හා ගැඹුරු සිංහල පදවැල් වලට නගන ගීත රචකයෙකි.">
+            Born and raised in Sri Lanka with a lifelong love for classical Sinhala poetry, acoustic storytelling, and late-night radio melodies, Supun B Fernando writes lyrics that feel like a quiet conversation with someone who truly understands you.
+          </p>
+          <p class="mt-4 text-sm sm:text-base text-muted leading-relaxed" data-en="Bridging the timeless warmth of Sri Lanka's golden songwriting era with contemporary minimalist expression, his work spans melancholic ballads, romantic acoustic pieces, heritage-inspired folk songs, and cinema themes." data-si="පැරණි ස්වර්ණමය සිංහල ගීත යුගයේ ගැඹුර නවීන සරල සංගීතමය භාවය සමඟ එක් කරමින් විරහ ගී, ප්‍රේම ගී, ජන-නවීන නිර්මාණ සහ සිනමා ගීත ඔහු අතින් ලියැවේ.">
+            Bridging the timeless warmth of Sri Lanka's golden songwriting era with contemporary minimalist expression, his work spans melancholic ballads, romantic acoustic pieces, heritage-inspired folk songs, and cinema themes.
+          </p>
+
+          <div class="mt-8 grid sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl border border-ivory/10 bg-espresso/60">
+              <p class="text-xs uppercase tracking-[0.2em] text-gold-light" data-en="Signature Themes" data-si="ප්‍රධාන තේමාවන්">Signature Themes</p>
+              <p class="mt-2 text-sm text-ivory/80" data-en="Rain, memory, unspoken love, homecoming, dawn & quiet resilience." data-si="වැස්ස, මතකය, නොකියූ ආදරය, නිවසේ උණුසුම සහ බලාපොරොත්තුව.">Rain, memory, unspoken love, homecoming, dawn &amp; quiet resilience.</p>
+            </div>
+            <div class="p-5 rounded-2xl border border-ivory/10 bg-espresso/60">
+              <p class="text-xs uppercase tracking-[0.2em] text-gold-light" data-en="Collaborations" data-si="සහයෝගීතා">Collaborations</p>
+              <p class="mt-2 text-sm text-ivory/80" data-en="Vocalists, acoustic composers, music producers, and independent filmmakers." data-si="ගායක ගායිකාවන්, සංගීත අධ්‍යක්ෂකවරුන් සහ චිත්‍රපට නිර්මාපකයින්.">Vocalists, acoustic composers, music producers, and independent filmmakers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATIVE PROCESS -->
+  <section class="py-20 bg-espresso/40 border-y border-gold/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="text-[11px] uppercase tracking-[0.26em] text-gold-light" data-en="How a Song Is Born" data-si="ගීතයක් උපදින අයුරු">How a Song Is Born</span>
+        <h2 class="mt-3 font-display text-4xl sm:text-5xl text-ivory" data-en="The Four-Step Ritual" data-si="නිර්මාණ ක්‍රියාවලිය">The Four-Step Ritual</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl border border-ivory/10 bg-obsidian/70 reveal">
+          <span class="font-display text-4xl text-gold-light">I</span>
+          <h3 class="mt-3 font-display text-2xl text-ivory" data-en="Listening" data-si="සවන් දීම">Listening</h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed" data-en="Absorbing the melody guide, story brief, silence, and emotional heartbeat of the singer." data-si="තනුවට, කතාවට සහ ගායකයාගේ හඬේ ඇති හැඟීමට ගැඹුරින් සවන් දීම.">Absorbing the melody guide, story brief, silence, and emotional heartbeat of the singer.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-ivory/10 bg-obsidian/70 reveal" data-delay="80">
+          <span class="font-display text-4xl text-gold-light">II</span>
+          <h3 class="mt-3 font-display text-2xl text-ivory" data-en="Metaphor" data-si="රූපක සොයා යෑම">Metaphor</h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed" data-en="Discovering a single unforgettable image — a clay lamp, wet glass, or fading dusk — to anchor the song." data-si="ගීතය මතකයේ රඳවන අපූරු සංකේතයක් හෝ රූපකයක් තෝරාගැනීම.">Discovering a single unforgettable image — a clay lamp, wet glass, or fading dusk — to anchor the song.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-ivory/10 bg-obsidian/70 reveal" data-delay="160">
+          <span class="font-display text-4xl text-gold-light">III</span>
+          <h3 class="mt-3 font-display text-2xl text-ivory" data-en="Meter &amp; Ink" data-si="රිද්මය හා පද">Meter &amp; Ink</h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed" data-en="Crafting natural Sinhala phrasing where every long vowel lands effortlessly on the musical breath." data-si="සෑම අකුරක්ම සහ ස්වරයක්ම සංගීතයේ හුස්ම සමඟ හරියටම මුසු කිරීම.">Crafting natural Sinhala phrasing where every long vowel lands effortlessly on the musical breath.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-ivory/10 bg-obsidian/70 reveal" data-delay="240">
+          <span class="font-display text-4xl text-gold-light">IV</span>
+          <h3 class="mt-3 font-display text-2xl text-ivory" data-en="Refinement" data-si="සියුම් ඔපමට්ටම්">Refinement</h3>
+          <p class="mt-2 text-sm text-muted leading-relaxed" data-en="Collaborating closely during demo vocals to trim excess words until every line feels inevitable." data-si="පටිගත කිරීමට පෙර ගායකයා සමඟ එක්ව අනවශ්‍ය වචන ඉවත් කර ගීතය සම්පූර්ණ කිරීම.">Collaborating closely during demo vocals to trim excess words until every line feels inevitable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY TIMELINE -->
+  <section class="py-20 sm:py-28">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-16 reveal">
+        <span class="text-[11px] uppercase tracking-[0.26em] text-gold-light" data-en="Milestones" data-si="සන්ධිස්ථාන">Milestones</span>
+        <h2 class="mt-3 font-display text-4xl sm:text-5xl text-ivory" data-en="Creative Journey" data-si="ගීත රචනා ගමන">Creative Journey</h2>
+      </div>
+      <div id="timeline-list" class="relative border-l border-gold/30 pl-8 sm:pl-12 space-y-12">
+        <!-- Rendered by inline script from SBF_DATA.timeline -->
+      </div>
+    </div>
+  </section>
+
+  <!-- WRITING DESK VISUAL -->
+  <section class="pb-24">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="rounded-3xl overflow-hidden border border-gold/25 relative reveal-scale">
+        <img src="assets/images/writing-desk.jpg" alt="Songwriter notebook, Ceylon tea, candle and jasmine" class="w-full h-[360px] sm:h-[480px] object-cover" loading="lazy" />
+        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/35 to-transparent flex items-end p-8 sm:p-12">
+          <div class="max-w-xl">
+            <h3 class="font-display text-3xl sm:text-4xl text-ivory" data-en="Want to create something timeless together?" data-si="අමරණීය ගීතයක් එක්ව නිර්මාණය කරමුද?">Want to create something timeless together?</h3>
+            <a href="contact.html" class="mt-5 inline-flex btn-gold px-7 py-3 rounded-full text-sm" data-i18n="nav.cta">Commission a Song</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-gold/15 bg-espresso/70 py-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <p>© <span data-year>2026</span> Supun B Fernando. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <div class="flex items-center gap-6">
+        <a href="works.html" class="hover:text-gold-light" data-i18n="nav.works">Discography</a>
+        <a href="lyrics.html" class="hover:text-gold-light" data-i18n="nav.lyrics">Lyric Journal</a>
+        <a href="contact.html" class="hover:text-gold-light" data-i18n="nav.contact">Collaborate</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    (function () {
+      function renderTimeline() {
+        const el = document.getElementById("timeline-list");
+        if (!el || !window.SBF_DATA) return;
+        const lang = window.sbfGetLang ? window.sbfGetLang() : "en";
+        el.innerHTML = window.SBF_DATA.timeline
+          .map(
+            (t) => `
+          <div class="relative">
+            <span class="absolute -left-[41px] sm:-left-[57px] top-1.5 w-4 h-4 rounded-full bg-gold border-4 border-obsidian shadow"></span>
+            <span class="text-xs uppercase tracking-[0.26em] text-gold-light font-semibold">${t.year}</span>
+            <h3 class="mt-1 font-display text-2xl sm:text-3xl text-ivory">${lang === "si" ? t.titleSi : t.titleEn}</h3>
+            <p class="mt-2 text-sm sm:text-base text-muted leading-relaxed max-w-2xl">${lang === "si" ? t.descSi : t.descEn}</p>
+          </div>`
+          )
+          .join("");
+      }
+      document.addEventListener("DOMContentLoaded", renderTimeline);
+      window.addEventListener("sbf:langchange", renderTimeline);
+    })();
+  </script>
+</body>
+</html>

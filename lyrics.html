@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lyric Journal — Supun B Fernando | Poetry &amp; Annotations</title>
+  <meta name="description" content="Read raw Sinhala lyric drafts, poetic annotations, and reflections inside the editorial Lyric Journal of Supun B Fernando." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Sans+Sinhala:wght@300;400;500;600;700&family=Noto+Serif+Sinhala:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: "#0b0a09",
+            espresso: "#14110e",
+            surface: "#1b1713",
+            gold: { DEFAULT: "#c9a25b", light: "#e6c88a" },
+            ivory: "#f4ede1",
+            muted: "#a69a8a"
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', '"Noto Serif Sinhala"', "serif"],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Sinhala"', "sans-serif"],
+            sinhala: ['"Noto Serif Sinhala"', "serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-obsidian text-ivory">
+
+  <!-- NAVIGATION -->
+  <header id="site-nav" class="site-nav fixed top-0 inset-x-0 z-50 border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group shrink-0">
+        <span class="w-10 h-10 rounded-full border border-gold/50 bg-espresso/80 flex items-center justify-center font-display text-xl text-gold-light">S</span>
+        <div class="leading-tight">
+          <span class="block font-display text-lg sm:text-xl tracking-wide text-ivory group-hover:text-gold-light transition-colors">Supun B Fernando</span>
+          <span class="block text-[10px] tracking-[0.26em] uppercase text-muted" data-en="Sinhala Lyricist" data-si="සිංහල ගීත රචක">Sinhala Lyricist</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8 text-sm">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">Story</a>
+        <a href="works.html" class="nav-link" data-i18n="nav.works">Discography</a>
+        <a href="lyrics.html" class="nav-link" data-i18n="nav.lyrics">Lyric Journal</a>
+        <a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Gallery</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Collaborate</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <div class="lang-toggle">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="si">සිං</button>
+        </div>
+        <a href="contact.html" class="hidden sm:inline-flex items-center btn-gold text-xs px-5 py-2.5 rounded-full" data-i18n="nav.cta">Commission a Song</a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="lg:hidden w-10 h-10 rounded-full border border-ivory/15 flex items-center justify-center text-ivory">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="fixed inset-0 z-[70] bg-obsidian/98 backdrop-blur-xl translate-x-full pointer-events-none transition-transform duration-400 flex flex-col justify-between p-8">
+    <div class="flex items-center justify-between">
+      <span class="font-display text-2xl text-gold-light">Supun B Fernando</span>
+      <button id="mobile-menu-close" type="button" aria-label="Close menu" class="w-10 h-10 rounded-full border border-ivory/20 flex items-center justify-center text-ivory">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-5 text-2xl font-display">
+      <a href="index.html" class="mobile-nav-link" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="mobile-nav-link" data-i18n="nav.about">Story</a>
+      <a href="works.html" class="mobile-nav-link" data-i18n="nav.works">Discography</a>
+      <a href="lyrics.html" class="mobile-nav-link" data-i18n="nav.lyrics">Lyric Journal</a>
+      <a href="gallery.html" class="mobile-nav-link" data-i18n="nav.gallery">Gallery</a>
+      <a href="contact.html" class="mobile-nav-link" data-i18n="nav.contact">Collaborate</a>
+    </nav>
+    <div class="pt-6 border-t border-ivory/10 flex items-center justify-between">
+      <span class="text-xs text-muted">Colombo, Sri Lanka</span>
+      <a href="contact.html" class="btn-gold text-xs px-5 py-2.5 rounded-full" data-i18n="nav.cta">Commission a Song</a>
+    </div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="relative pt-36 pb-12 sm:pt-44 sm:pb-16 overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <img src="assets/images/writing-desk.jpg" alt="Notebook and candlelight" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-b from-obsidian via-obsidian/70 to-obsidian"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 text-center">
+      <span class="text-[11px] uppercase tracking-[0.28em] text-gold-light" data-en="Annotated Notebook" data-si="කාව්‍ය සටහන් පොත">Annotated Notebook</span>
+      <h1 class="mt-4 font-display text-5xl sm:text-6xl text-ivory" data-en="The Lyric Journal" data-si="පද පෙළ සටහන් පොත">The Lyric Journal</h1>
+      <p class="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-muted" data-en="Tap any underlined Sinhala verse line to reveal the metaphor and emotional craft written behind it. Switch between Midnight Ink and Warm Parchment reading modes." data-si="ඕනෑම පද පේළියක් මත ක්ලික් කර එහි සැඟවුණු අරුත සහ රූපකය කියවන්න.">
+        Tap any underlined Sinhala verse line to reveal the metaphor and emotional craft written behind it. Switch between Midnight Ink and Warm Parchment reading modes.
+      </p>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE JOURNAL WORKSPACE -->
+  <section class="pb-24">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <!-- Category Pills & Paper Mode Toggle -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+        <div class="flex flex-wrap gap-2">
+          <button type="button" class="filter-chip active" data-jfilter="all" data-en="All Entries" data-si="සියලු සටහන්">All Entries</button>
+          <button type="button" class="filter-chip" data-jfilter="rain" data-en="Rainy Nights" data-si="වැසි රෑ">Rainy Nights</button>
+          <button type="button" class="filter-chip" data-jfilter="love" data-en="Love &amp; Quiet" data-si="ප්‍රේමය">Love &amp; Quiet</button>
+          <button type="button" class="filter-chip" data-jfilter="hope" data-en="Hope &amp; Home" data-si="බලාපොරොත්තුව">Hope &amp; Home</button>
+          <button type="button" class="filter-chip" data-jfilter="drafts" data-en="Raw Drafts" data-si="කෙටුම්පත්">Raw Drafts</button>
+        </div>
+
+        <div class="inline-flex items-center p-1 rounded-full border border-gold/30 bg-espresso/80 self-start">
+          <button id="mode-ink-btn" type="button" class="filter-chip active !py-1.5 !px-4 !text-xs !border-0" data-en="Midnight Ink" data-si="රාත්‍රී තීන්ත">Midnight Ink</button>
+          <button id="mode-parchment-btn" type="button" class="filter-chip !py-1.5 !px-4 !text-xs !border-0" data-en="Parchment" data-si="පුස්කොළ පැහැය">Parchment</button>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Sidebar Entry List -->
+        <aside class="lg:col-span-4 space-y-3" id="journal-list">
+          <!-- Populated by assets/js/lyrics.js -->
+        </aside>
+
+        <!-- Reading Sheet -->
+        <article id="journal-sheet" class="journal-sheet mode-ink lg:col-span-8 p-7 sm:p-10 lg:p-12 shadow-2xl">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b journal-line">
+            <div class="flex items-center gap-4">
+              <img id="j-cover" src="assets/images/detail-rain-window.jpg" alt="Journal entry artwork" class="w-16 h-16 rounded-xl object-cover border border-gold/30 shrink-0" />
+              <div>
+                <p id="j-date" class="text-[11px] uppercase tracking-[0.22em] journal-accent font-medium"></p>
+                <p id="j-mood" class="text-xs journal-muted mt-0.5"></p>
+              </div>
+            </div>
+            <button id="j-copy-btn" type="button" class="self-start sm:self-auto px-4 py-2 rounded-full border border-gold/40 text-xs journal-accent hover:bg-gold/15 transition-colors" data-en="Copy Excerpt" data-si="පිටපත් කරන්න">
+              Copy Excerpt
+            </button>
+          </div>
+
+          <div class="mt-8">
+            <h2 id="j-title-si" class="font-sinhala text-3xl sm:text-4xl"></h2>
+            <p id="j-title-en" class="font-display italic text-xl journal-muted mt-1"></p>
+          </div>
+
+          <!-- Annotated Lyric Lines -->
+          <div id="j-lines" class="mt-8 space-y-5">
+            <!-- Populated by assets/js/lyrics.js -->
+          </div>
+
+          <!-- Writer's Metaphor Note Panel -->
+          <div id="j-annotation-box" class="mt-8 p-5 rounded-2xl border border-gold/30 bg-gold/10 transition-opacity duration-300">
+            <p class="text-[10px] uppercase tracking-[0.24em] journal-accent font-semibold mb-1.5" data-en="Metaphor Note" data-si="රූපක සටහන">Metaphor Note</p>
+            <p id="j-annotation-line" class="font-sinhala text-sm journal-accent mb-1"></p>
+            <p id="j-annotation-text" class="text-sm leading-relaxed"></p>
+          </div>
+
+          <!-- Closing Reflection -->
+          <div class="mt-8 pt-6 border-t journal-line">
+            <p class="text-[10px] uppercase tracking-[0.24em] journal-muted mb-2" data-en="Writer's Reflection" data-si="රචකයාගේ අදහස">Writer's Reflection</p>
+            <p id="j-reflection" class="font-display italic text-lg sm:text-xl leading-relaxed journal-muted"></p>
+            <p class="mt-5 text-xs uppercase tracking-[0.24em] journal-accent">— Supun B Fernando</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-gold/15 bg-espresso/70 py-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <p>© <span data-year>2026</span> Supun B Fernando. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <div class="flex items-center gap-6">
+        <a href="works.html" class="hover:text-gold-light" data-i18n="nav.works">Discography</a>
+        <a href="gallery.html" class="hover:text-gold-light" data-i18n="nav.gallery">Gallery</a>
+        <a href="contact.html" class="hover:text-gold-light" data-i18n="nav.contact">Collaborate</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/lyrics.js"></script>
+</body>
+</html>

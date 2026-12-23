@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collaborate — Supun B Fernando | Commission Sinhala Lyrics</title>
+  <meta name="description" content="Commission custom Sinhala song lyrics or start a creative collaboration with Supun B Fernando." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Sans+Sinhala:wght@300;400;500;600;700&family=Noto+Serif+Sinhala:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: "#0b0a09",
+            espresso: "#14110e",
+            surface: "#1b1713",
+            gold: { DEFAULT: "#c9a25b", light: "#e6c88a" },
+            ivory: "#f4ede1",
+            muted: "#a69a8a"
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', '"Noto Serif Sinhala"', "serif"],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Sinhala"', "sans-serif"],
+            sinhala: ['"Noto Serif Sinhala"', "serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-obsidian text-ivory">
+
+  <!-- NAVIGATION -->
+  <header id="site-nav" class="site-nav fixed top-0 inset-x-0 z-50 border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group shrink-0">
+        <span class="w-10 h-10 rounded-full border border-gold/50 bg-espresso/80 flex items-center justify-center font-display text-xl text-gold-light">S</span>
+        <div class="leading-tight">
+          <span class="block font-display text-lg sm:text-xl tracking-wide text-ivory group-hover:text-gold-light transition-colors">Supun B Fernando</span>
+          <span class="block text-[10px] tracking-[0.26em] uppercase text-muted" data-en="Sinhala Lyricist" data-si="සිංහල ගීත රචක">Sinhala Lyricist</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8 text-sm">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">Story</a>
+        <a href="works.html" class="nav-link" data-i18n="nav.works">Discography</a>
+        <a href="lyrics.html" class="nav-link" data-i18n="nav.lyrics">Lyric Journal</a>
+        <a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Gallery</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Collaborate</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <div class="lang-toggle">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="si">සිං</button>
+        </div>
+        <a href="works.html" class="hidden sm:inline-flex items-center btn-outline-gold text-xs px-5 py-2.5 rounded-full" data-i18n="nav.works">Discography</a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="lg:hidden w-10 h-10 rounded-full border border-ivory/15 flex items-center justify-center text-ivory">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="fixed inset-0 z-[70] bg-obsidian/98 backdrop-blur-xl translate-x-full pointer-events-none transition-transform duration-400 flex flex-col justify-between p-8">
+    <div class="flex items-center justify-between">
+      <span class="font-display text-2xl text-gold-light">Supun B Fernando</span>
+      <button id="mobile-menu-close" type="button" aria-label="Close menu" class="w-10 h-10 rounded-full border border-ivory/20 flex items-center justify-center text-ivory">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-5 text-2xl font-display">
+      <a href="index.html" class="mobile-nav-link" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="mobile-nav-link" data-i18n="nav.about">Story</a>
+      <a href="works.html" class="mobile-nav-link" data-i18n="nav.works">Discography</a>
+      <a href="lyrics.html" class="mobile-nav-link" data-i18n="nav.lyrics">Lyric Journal</a>
+      <a href="gallery.html" class="mobile-nav-link" data-i18n="nav.gallery">Gallery</a>
+      <a href="contact.html" class="mobile-nav-link" data-i18n="nav.contact">Collaborate</a>
+    </nav>
+    <div class="pt-6 border-t border-ivory/10 flex items-center justify-between">
+      <span class="text-xs text-muted">Colombo, Sri Lanka</span>
+      <a href="works.html" class="btn-outline-gold text-xs px-5 py-2.5 rounded-full" data-i18n="nav.works">Discography</a>
+    </div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="relative pt-36 pb-14 sm:pt-44 sm:pb-16 overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <img src="assets/images/cover-lanterns.jpg" alt="Warm clay oil lamps" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-b from-obsidian via-obsidian/70 to-obsidian"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 text-center">
+      <span class="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.26em] text-gold-light px-4 py-1.5 rounded-full border border-gold/30 bg-espresso/70">
+        <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+        <span data-en="Open for New Collaborations" data-si="නව නිර්මාණ සඳහා විවෘතයි">Open for New Collaborations</span>
+      </span>
+      <h1 class="mt-5 font-display text-5xl sm:text-6xl text-ivory" data-en="Let's Write Your Next Song" data-si="ඔබේ මීළඟ ගීතය එක්ව ලියමු">Let's Write Your Next Song</h1>
+      <p class="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-muted" data-en="Share your melody, concept, film brief, or dream release. Every message is read personally with care." data-si="ඔබේ තනුව, කතා තේමාව හෝ සංගීත අදහස අප සමඟ බෙදාගන්න.">
+        Share your melody, concept, film brief, or dream release. Every message is read personally with care.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT SPLIT -->
+  <section class="pb-20">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <!-- Left Info Cards -->
+        <div class="lg:col-span-5 space-y-6 reveal-left">
+          <div class="rounded-3xl overflow-hidden border border-gold/25">
+            <img src="assets/images/portrait-supun.jpg" alt="Supun B Fernando" class="w-full h-72 object-cover object-top" />
+            <div class="p-6 bg-espresso/90">
+              <p class="font-display text-2xl text-ivory">Supun B Fernando</p>
+              <p class="text-xs uppercase tracking-[0.22em] text-gold-light mt-1" data-en="Sinhala Songwriter · Lyricist" data-si="සිංහල ගීත රචක">Sinhala Songwriter · Lyricist</p>
+              <p class="mt-4 text-sm text-muted leading-relaxed" data-en="Available for custom single releases, melody-to-lyric commissions, cinema themes, acoustic sessions, and artistic consultations worldwide." data-si="තනි ගීත, ඇල්බම, චිත්‍රපට ගීත සහ සජීවී සංගීත වැඩසටහන් වෙනුවෙන් ලොව පුරා ඕනෑම කලාකරුවෙකුට සම්බන්ධ විය හැක.">
+                Available for custom single releases, melody-to-lyric commissions, cinema themes, acoustic sessions, and artistic consultations worldwide.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl border border-ivory/10 bg-espresso/60 space-y-4">
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <p class="text-[10px] uppercase tracking-[0.24em] text-gold-light" data-en="Direct Email" data-si="ඊමේල්">Direct Email</p>
+                <a href="mailto:hello@supunbfernando.lk" class="text-sm sm:text-base text-ivory hover:text-gold-light transition-colors">hello@supunbfernando.lk</a>
+              </div>
+              <button id="copy-email-btn" type="button" class="px-3.5 py-1.5 rounded-full border border-gold/35 text-xs text-gold-light hover:bg-gold/15 transition-colors" data-en="Copy" data-si="පිටපත්">Copy</button>
+            </div>
+            <div class="pt-4 border-t border-ivory/10">
+              <p class="text-[10px] uppercase tracking-[0.24em] text-gold-light" data-en="Based In" data-si="පදිංචිය">Based In</p>
+              <p class="text-sm text-ivory/85 mt-0.5" data-en="Colombo, Sri Lanka · Remote Collaborations Worldwide" data-si="කොළඹ, ශ්‍රී ලංකාව · දුරස්ථ සහයෝගීතා">Colombo, Sri Lanka · Remote Collaborations Worldwide</p>
+            </div>
+            <div class="pt-4 border-t border-ivory/10">
+              <p class="text-[10px] uppercase tracking-[0.24em] text-gold-light" data-en="Typical Response" data-si="පිළිතුරු කාලය">Typical Response</p>
+              <p class="text-sm text-ivory/85 mt-0.5" data-en="Within 24–48 hours" data-si="පැය 24–48 ඇතුළත">Within 24–48 hours</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Project Brief Form -->
+        <div class="lg:col-span-7 reveal-right">
+          <form id="commission-form" novalidate class="p-7 sm:p-10 rounded-3xl border border-gold/25 bg-espresso/75 backdrop-blur-md shadow-2xl space-y-6">
+            <div>
+              <h2 class="font-display text-3xl text-ivory" data-en="Project Brief" data-si="ව්‍යාපෘති විස්තර">Project Brief</h2>
+              <p class="text-xs text-muted mt-1" data-en="Demo contact form — ready to plug into Formspree, Web3Forms, or EmailJS later." data-si="මෙය නිදර්ශන ආකෘතියකි. පසුව Formspree හෝ EmailJS වෙත සම්බන්ධ කළ හැක.">
+                Demo contact form — ready to plug into Formspree, Web3Forms, or EmailJS later.
+              </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="f-name" class="block text-xs uppercase tracking-[0.18em] text-gold-light mb-2" data-en="Your Name *" data-si="ඔබේ නම *">Your Name *</label>
+                <input id="f-name" type="text" required data-placeholder-en="e.g. Kavinda Silva" data-placeholder-si="උදා: කවිඳු සිල්වා" placeholder="e.g. Kavinda Silva" class="w-full px-4 py-3 rounded-xl bg-obsidian/80 border border-ivory/15 text-sm text-ivory placeholder:text-muted focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label for="f-email" class="block text-xs uppercase tracking-[0.18em] text-gold-light mb-2" data-en="Email Address *" data-si="ඊමේල් ලිපිනය *">Email Address *</label>
+                <input id="f-email" type="email" required placeholder="you@studio.lk" class="w-full px-4 py-3 rounded-xl bg-obsidian/80 border border-ivory/15 text-sm text-ivory placeholder:text-muted focus:outline-none focus:border-gold" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="f-type" class="block text-xs uppercase tracking-[0.18em] text-gold-light mb-2" data-en="Project Type" data-si="නිර්මාණ වර්ගය">Project Type</label>
+                <select id="f-type" class="w-full px-4 py-3 rounded-xl bg-obsidian/80 border border-ivory/15 text-sm text-ivory focus:outline-none focus:border-gold">
+                  <option value="Custom Sinhala Single">Custom Sinhala Single (තනි ගීතයක්)</option>
+                  <option value="Lyrics to Existing Melody">Lyrics to Existing Melody (තනුවකට පද)</option>
+                  <option value="Album / EP Concept">Album / EP Concept (ඇල්බමයක්)</option>
+                  <option value="Film / Tele Theme Song">Film / Tele Theme Song (සිනමා / ටෙලි)</option>
+                  <option value="License Unreleased Draft">License Unreleased Draft (කෙටුම්පතක්)</option>
+                </select>
+              </div>
+              <div>
+                <label for="f-deadline" class="block text-xs uppercase tracking-[0.18em] text-gold-light mb-2" data-en="Target Timeline" data-si="අවශ්‍ය කාලය">Target Timeline</label>
+                <input id="f-deadline" type="text" data-placeholder-en="e.g. Early February 2027" data-placeholder-si="උදා: පෙබරවාරි 2027" placeholder="e.g. Early February 2027" class="w-full px-4 py-3 rounded-xl bg-obsidian/80 border border-ivory/15 text-sm text-ivory placeholder:text-muted focus:outline-none focus:border-gold" />
+              </div>
+            </div>
+
+            <div>
+              <span class="block text-xs uppercase tracking-[0.18em] text-gold-light mb-3" data-en="Select Song Mood (optional)" data-si="ගීතයේ හැඟීම තෝරන්න">Select Song Mood (optional)</span>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" class="filter-chip mood-chip" data-mood="Melancholic">Melancholic · විරහව</button>
+                <button type="button" class="filter-chip mood-chip" data-mood="Romantic">Romantic · ප්‍රේමය</button>
+                <button type="button" class="filter-chip mood-chip" data-mood="Acoustic">Acoustic · සරල</button>
+                <button type="button" class="filter-chip mood-chip" data-mood="Hopeful">Hopeful · බලාපොරොත්තුව</button>
+                <button type="button" class="filter-chip mood-chip" data-mood="Nostalgic">Nostalgic · මතකය</button>
+                <button type="button" class="filter-chip mood-chip" data-mood="Cinema">Cinematic · සිනමා</button>
+              </div>
+            </div>
+
+            <div>
+              <label for="f-message" class="block text-xs uppercase tracking-[0.18em] text-gold-light mb-2" data-en="Tell Me About Your Song *" data-si="ඔබේ ගීතය ගැන විස්තර කරන්න *">Tell Me About Your Song *</label>
+              <textarea id="f-message" rows="5" required data-placeholder-en="Describe the story, vocalist style, reference songs, or share a link to your scratch melody..." data-placeholder-si="ගීතයේ කතාව, ගායකයාගේ ශෛලිය හෝ තනුව ගැන කෙටි විස්තරයක් ලියන්න..." placeholder="Describe the story, vocalist style, reference songs, or share a link to your scratch melody..." class="w-full px-4 py-3 rounded-xl bg-obsidian/80 border border-ivory/15 text-sm text-ivory placeholder:text-muted focus:outline-none focus:border-gold resize-y"></textarea>
+            </div>
+
+            <button type="submit" class="btn-gold w-full py-4 rounded-full text-sm tracking-wide" data-en="Send Collaboration Brief" data-si="යෝජනාව යවන්න">
+              Send Collaboration Brief
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDION -->
+  <section class="py-20 bg-espresso/40 border-t border-gold/10">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-12 reveal">
+        <span class="text-[11px] uppercase tracking-[0.26em] text-gold-light" data-en="Common Questions" data-si="නිතර අසන ප්‍රශ්න">Common Questions</span>
+        <h2 class="mt-3 font-display text-4xl sm:text-5xl text-ivory" data-en="Commissioning FAQs" data-si="සහයෝගීතා විස්තර">Commissioning FAQs</h2>
+      </div>
+      <div id="faq-list" class="space-y-4">
+        <!-- Populated by assets/js/contact.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBMISSION SUCCESS MODAL -->
+  <div id="success-modal" class="modal-backdrop fixed inset-0 z-[100] bg-obsidian/85 backdrop-blur-lg flex items-center justify-center p-4">
+    <div class="modal-panel max-w-md w-full rounded-3xl border border-gold/35 bg-espresso p-8 text-center shadow-2xl">
+      <div class="w-16 h-16 mx-auto rounded-full bg-gold/15 border border-gold/45 flex items-center justify-center text-gold-light text-2xl">✦</div>
+      <h3 class="mt-5 font-display text-3xl text-ivory" data-en="Brief Received" data-si="පණිවිඩය ලැබුණි">Brief Received</h3>
+      <p id="success-summary" class="mt-3 text-sm text-muted leading-relaxed"></p>
+      <button id="success-close" type="button" class="mt-7 btn-gold px-8 py-3 rounded-full text-sm" data-en="Done" data-si="හරි">Done</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-gold/15 bg-espresso/70 py-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <p>© <span data-year>2026</span> Supun B Fernando. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="hover:text-gold-light" data-i18n="nav.home">Home</a>
+        <a href="works.html" class="hover:text-gold-light" data-i18n="nav.works">Discography</a>
+        <a href="lyrics.html" class="hover:text-gold-light" data-i18n="nav.lyrics">Lyric Journal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/contact.js"></script>
+</body>
+</html>

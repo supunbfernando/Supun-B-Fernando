@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Supun B Fernando | Visual Archive</title>
+  <meta name="description" content="Editorial photography, studio moments, songwriting notebooks, and visual artwork from Supun B Fernando." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Sans+Sinhala:wght@300;400;500;600;700&family=Noto+Serif+Sinhala:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: "#0b0a09",
+            espresso: "#14110e",
+            surface: "#1b1713",
+            gold: { DEFAULT: "#c9a25b", light: "#e6c88a" },
+            ivory: "#f4ede1",
+            muted: "#a69a8a"
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', '"Noto Serif Sinhala"', "serif"],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Sinhala"', "sans-serif"],
+            sinhala: ['"Noto Serif Sinhala"', "serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-obsidian text-ivory">
+
+  <!-- NAVIGATION -->
+  <header id="site-nav" class="site-nav fixed top-0 inset-x-0 z-50 border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group shrink-0">
+        <span class="w-10 h-10 rounded-full border border-gold/50 bg-espresso/80 flex items-center justify-center font-display text-xl text-gold-light">S</span>
+        <div class="leading-tight">
+          <span class="block font-display text-lg sm:text-xl tracking-wide text-ivory group-hover:text-gold-light transition-colors">Supun B Fernando</span>
+          <span class="block text-[10px] tracking-[0.26em] uppercase text-muted" data-en="Sinhala Lyricist" data-si="සිංහල ගීත රචක">Sinhala Lyricist</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8 text-sm">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">Story</a>
+        <a href="works.html" class="nav-link" data-i18n="nav.works">Discography</a>
+        <a href="lyrics.html" class="nav-link" data-i18n="nav.lyrics">Lyric Journal</a>
+        <a href="gallery.html" class="nav-link" data-i18n="nav.gallery">Gallery</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Collaborate</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <div class="lang-toggle">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="si">සිං</button>
+        </div>
+        <a href="contact.html" class="hidden sm:inline-flex items-center btn-gold text-xs px-5 py-2.5 rounded-full" data-i18n="nav.cta">Commission a Song</a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="lg:hidden w-10 h-10 rounded-full border border-ivory/15 flex items-center justify-center text-ivory">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="fixed inset-0 z-[70] bg-obsidian/98 backdrop-blur-xl translate-x-full pointer-events-none transition-transform duration-400 flex flex-col justify-between p-8">
+    <div class="flex items-center justify-between">
+      <span class="font-display text-2xl text-gold-light">Supun B Fernando</span>
+      <button id="mobile-menu-close" type="button" aria-label="Close menu" class="w-10 h-10 rounded-full border border-ivory/20 flex items-center justify-center text-ivory">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-5 text-2xl font-display">
+      <a href="index.html" class="mobile-nav-link" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="mobile-nav-link" data-i18n="nav.about">Story</a>
+      <a href="works.html" class="mobile-nav-link" data-i18n="nav.works">Discography</a>
+      <a href="lyrics.html" class="mobile-nav-link" data-i18n="nav.lyrics">Lyric Journal</a>
+      <a href="gallery.html" class="mobile-nav-link" data-i18n="nav.gallery">Gallery</a>
+      <a href="contact.html" class="mobile-nav-link" data-i18n="nav.contact">Collaborate</a>
+    </nav>
+    <div class="pt-6 border-t border-ivory/10 flex items-center justify-between">
+      <span class="text-xs text-muted">Colombo, Sri Lanka</span>
+      <a href="contact.html" class="btn-gold text-xs px-5 py-2.5 rounded-full" data-i18n="nav.cta">Commission a Song</a>
+    </div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="relative pt-36 pb-12 sm:pt-44 sm:pb-16 overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <img src="assets/images/cover-moonlight.jpg" alt="Moonlit lagoon" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-b from-obsidian via-obsidian/70 to-obsidian"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 text-center">
+      <span class="text-[11px] uppercase tracking-[0.28em] text-gold-light" data-en="Photography &amp; Moodboards" data-si="ඡායාරූප සහ කලා නිර්මාණ">Photography &amp; Moodboards</span>
+      <h1 class="mt-4 font-display text-5xl sm:text-6xl text-ivory" data-en="Visual Archive" data-si="ඡායාරූප එකතුව">Visual Archive</h1>
+      <p class="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-muted" data-en="Frames captured between midnight writing desks, recording booths, and the misty landscapes that inspire every verse. Click any photo for full-screen view." data-si="ලියන මේසය, පටිගත කිරීම් මැදිරිය සහ සොබාදහම අතරින් ගත් සුන්දර දසුන්.">
+        Frames captured between midnight writing desks, recording booths, and the misty landscapes that inspire every verse. Click any photo for full-screen view.
+      </p>
+    </div>
+  </section>
+
+  <!-- GALLERY MASONRY -->
+  <section class="pb-24">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-wrap justify-center gap-2 mb-12">
+        <button type="button" class="filter-chip active" data-gfilter="all" data-en="All Frames" data-si="සියල්ල">All Frames</button>
+        <button type="button" class="filter-chip" data-gfilter="behind" data-en="Behind the Ink" data-si="පෑන පිටුපස">Behind the Ink</button>
+        <button type="button" class="filter-chip" data-gfilter="studio" data-en="Studio Sessions" data-si="මැදිරිය">Studio Sessions</button>
+        <button type="button" class="filter-chip" data-gfilter="art" data-en="Cover Artwork" data-si="ගීත කලා">Cover Artwork</button>
+        <button type="button" class="filter-chip" data-gfilter="stage" data-en="Inspiration &amp; Dusk" data-si="සැන්දෑව">Inspiration &amp; Dusk</button>
+      </div>
+
+      <div id="gallery-grid" class="masonry-grid">
+        <!-- Populated by assets/js/gallery.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FULLSCREEN LIGHTBOX -->
+  <div id="lightbox" class="modal-backdrop fixed inset-0 z-[100] bg-obsidian/96 backdrop-blur-xl flex items-center justify-center p-4 sm:p-8">
+    <button id="lb-close" type="button" aria-label="Close lightbox" class="absolute top-6 right-6 w-11 h-11 rounded-full border border-ivory/25 bg-obsidian/70 text-ivory hover:border-gold hover:text-gold-light flex items-center justify-center transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button id="lb-prev" type="button" aria-label="Previous image" class="absolute left-3 sm:left-8 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full border border-ivory/25 bg-obsidian/70 text-ivory hover:border-gold hover:text-gold-light flex items-center justify-center transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+    </button>
+    <button id="lb-next" type="button" aria-label="Next image" class="absolute right-3 sm:right-8 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full border border-ivory/25 bg-obsidian/70 text-ivory hover:border-gold hover:text-gold-light flex items-center justify-center transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+    </button>
+
+    <div class="modal-panel max-w-5xl w-full flex flex-col items-center">
+      <img id="lb-img" src="" alt="" class="max-h-[72vh] w-auto rounded-2xl border border-gold/25 shadow-2xl object-contain" />
+      <div class="mt-5 text-center max-w-xl">
+        <span id="lb-counter" class="text-[11px] tracking-[0.26em] uppercase text-gold-light"></span>
+        <h3 id="lb-title" class="mt-1 font-display text-2xl sm:text-3xl text-ivory"></h3>
+        <p id="lb-caption" class="mt-1 text-sm text-muted"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-gold/15 bg-espresso/70 py-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <p>© <span data-year>2026</span> Supun B Fernando. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <div class="flex items-center gap-6">
+        <a href="works.html" class="hover:text-gold-light" data-i18n="nav.works">Discography</a>
+        <a href="lyrics.html" class="hover:text-gold-light" data-i18n="nav.lyrics">Lyric Journal</a>
+        <a href="contact.html" class="hover:text-gold-light" data-i18n="nav.contact">Collaborate</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>
